@@ -9,3 +9,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision: competition badges added to README for kit check.
